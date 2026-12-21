@@ -1,4 +1,4 @@
-# HOMESTUCK-
+# davexmuko-
 
 HELLO im acepaced but as of right now i go by muko ^.^
 i use he/him primarily but my pronouns shift
