@@ -7,3 +7,5 @@ i am a minor please read my strawpage before you interact, its important to me t
 
 i love dave and bambi
 i only ship muko x dave (this isnt true)
+
+hi i returned to my slendytubbies interest i now ship guardian x ron
